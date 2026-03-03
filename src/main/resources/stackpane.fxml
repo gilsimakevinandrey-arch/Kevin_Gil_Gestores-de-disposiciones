@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="216.0" prefWidth="401.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.stack">
+   <children>
+      <Pane maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="171.0" prefWidth="202.0" style="-fx-background-color: #9a8fc8;">
+         <children>
+            <Pane layoutX="39.0" layoutY="28.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="116.0" prefWidth="125.0" style="-fx-background-color: #8dbdeb;">
+               <children>
+                  <Pane layoutX="23.0" layoutY="26.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="64.0" prefWidth="80.0" style="-fx-background-color: #a5e6c8;" />
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+   </children>
+</StackPane>
